@@ -1,0 +1,119 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px 0 20px 20px; /* <-- CHANGE THIS LINE */
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0;
+    color: #5d4037; /* A warm, inviting color */
+}
+
+#add-entry-btn {
+    background-color: #8d6e63; /* A pleasant, earthy tone */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: background-color 0.3s;
+}
+
+#add-entry-btn:hover {
+    background-color: #6d4c41;
+}
+
+.journal-entry {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fffaf0; /* A paper-like background color */
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.entry-title {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    font-size: 1.2em; /* Big font size for titles */
+    color: #444;
+    background: transparent;
+    border-bottom: 1px dashed #ccc;
+    box-sizing: border-box;
+}
+
+.entry-content {
+    width: 100%;
+    padding: 15px 10px;
+    border: none;
+    font-size: 1em; /* Big font size for writing */
+    line-height: 1.6;
+    height: 200px; /* Big writing area */
+    resize: vertical;
+    background: transparent;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+.entry-title:focus, .entry-content:focus {
+    outline: none;
+}
+
+.entry-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.save-btn, .cancel-btn {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-size: 18px;
+    background-color: transparent; /* <-- زر شفاف */
+    transition: all 0.3s ease;
+}
+
+.save-btn {
+    color: #4caf50; /* أخضر أنيق */
+}
+
+.cancel-btn {
+    color: black; 
+}
+
+.save-btn:hover {
+    background-color: rgba(76, 175, 80, 0.1);
+    border-color: white;
+}
+
+.cancel-btn:hover {
+    background-color: rgba(244, 67, 54, 0.1);
+    border-color: black;
+}
